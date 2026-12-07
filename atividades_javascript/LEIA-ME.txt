@@ -1,0 +1,17 @@
+ATIVIDADES DE JAVASCRIPT
+
+Conteúdo:
+- atividade_01.js até atividade_24.js
+- matriz_01.js até matriz_06.js
+
+Como executar:
+1. Instale o Node.js.
+2. Abra o terminal dentro desta pasta.
+3. Execute um arquivo com: node atividade_01.js
+4. Troque o nome pelo arquivo que deseja executar.
+
+Observações:
+- Os exercícios 9 e 10 foram separados para facilitar a entrega, embora estejam relacionados.
+- No exercício 10 foi adotado o critério de recuperação com média de 5 até menor que 7; confirme com o professor se a regra da turma for diferente.
+- Os exercícios 11 e 17 calculam o IMC, mas não aplicam categorias adultas: em adolescentes, a interpretação depende de idade e desenvolvimento.
+- Matrizes 3 e 6 recebem dados pelo terminal. Matrizes 4 e 5 incluem exemplos de execução que podem ser alterados.
